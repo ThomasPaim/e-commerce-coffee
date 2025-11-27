@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Merriweather:wght@300;400;700;900&family=Poppins:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        lora: ["Lora", "serif"],
+                        merriweather: ["Merriweather", "serif"],
+                        poppins: ["Poppins", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header class="flex flex-col w-full p-4 gap-8 bg-[#302216] text-white">
+
+
+        <section class="flex justify-between items-center px-8">
+
+
+            <h1 class="text-3xl font-extrabold font-merriweather">TP</h1>
+
+        </section>
+
+
+        <section class="flex items-center px-6 justify-between">
+            <div class="flex gap-5 items-center">
+                <a href="./index.html" class="flex gap-3 items-center">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <h3>Back to Shop</h3>
+                </a>
+            </div>
+
+            <div class="flex gap-5 items-center">
+                <i class="fa-solid fa-circle-info"></i>
+                <h3>Customer Support</h3>
+            </div>
+
+
+        </section>
+
+    </header>
+
+    <main class="p-3 bg-[#f5ebdd] flex  p-4 items-center font-lora flex-col  gap-12 h-[70vh]">
+        <h1 class="font-bold text-3xl">Sign Up</h1>
+
+        <section class="border border-black p-10 bg-white flex flex-col gap-5 items-center rounded-xl ">
+            <div>
+                <label for="email">Email</label>
+
+                <div class="flex items-center w-[300px] h-10 bg-white text-black px-2 rounded border border-black">
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input type="email" name="email"
+                        class="w-full h-full outline-none border-none px-2 rounded font-poppins text-sm">
+                </div>
+            </div>
+
+            <div>
+                <label for="password">Password</label>
+
+                <div class="flex items-center w-[300px] h-10 bg-white text-black px-2 rounded border border-black">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password" name="password"
+                        class="w-full h-full outline-none border-none px-2 rounded font-poppins text-sm">
+                </div>
+            </div>
+
+            <button class="bg-[#302216] text-white w-[300px] p-2 flex justify-around items-center">
+                Sign Up
+            </button>
+
+            <button class="w-[300px] flex items-center justify-center gap-3 
+    border border-zinc-500  
+    bg-white 
+    px-4 py-2 rounded-xl">
+
+                <i class="fa-brands fa-google text-lg"></i>
+                <span>Sign up with Google</span>
+            </button>
+
+            <p class="w-[300px] text-sm">By creating an account, you are agree to the 
+                <a href="" class="underline">Terms of Service and Privacy Policy</a> 
+            </p>
+
+            <p class="w-[300px] text-sm">Already have an account? Log in here
+                <a href="./login.html" class="underline">Log in here</a>
+            </p>
+
+                
+
+        </section>
+    </main>
+
+    <footer class="bg-[#302216] text-[#f5e8d9] font-lora p-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-10">
+
+            <div class="space-y-4">
+                <h3 class="text-xl font-semibold">Need help?</h3>
+                <button class="bg-[#efdbc7] text-[#302216] px-6 py-2 rounded-full shadow">
+                    Contact Us
+                </button>
+            </div>
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Customer Support</h3>
+                <ul class="space-y-1">
+                    <li>Returns & Warranty</li>
+                    <li>Payments</li>
+                    <li>Shipping</li>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Corporate Info</h3>
+                <ul class="space-y-1">
+                    <li>About Us</li>
+                    <li>Brands</li>
+                    <li>Affiliates</li>
+                    <li>Investors</li>
+                    <li>Cookies</li>
+                </ul>
+            </div>
+
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Customer Support</h3>
+                <ul class="space-y-1">
+                    <li>Buy Gift Cards</li>
+                    <li>Redeem Card</li>
+                </ul>
+            </div>
+
+
+            <div class="space-y-4">
+                <h3 class="text-xl font-semibold">Location</h3>
+                <p>United States</p>
+
+
+                <div class="flex items-center gap-5 text-3xl mt-4">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

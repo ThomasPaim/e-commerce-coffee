@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Merriweather:wght@300;400;700;900&family=Poppins:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        lora: ["Lora", "serif"],
+                        merriweather: ["Merriweather", "serif"],
+                        poppins: ["Poppins", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="leading-relaxed">
+
+    <header class="flex flex-col w-full p-4 gap-8 bg-[#302216] text-white">
+
+
+        <section class="flex justify-between items-center px-8">
+
+
+            <h1 class="text-3xl font-extrabold font-merriweather">TP</h1>
+
+            <div class="flex items-center w-[500px] h-10 bg-white text-black px-2 rounded">
+                <i class="fa-solid fa-magnifying-glass text-[#121212]"></i>
+
+                <input type="text" class="w-full h-full outline-none border-none px-2 rounded font-poppins text-sm">
+
+                <i class="fa-solid fa-x text-[#121212]"></i>
+            </div>
+
+
+            <div class="flex gap-8 text-2xl">
+                <i class="fa-solid fa-heart cursor-pointer"></i>
+                <a href="./login.html">
+                    <i class="fa-solid fa-user cursor-pointer"></i>
+                </a>
+
+                <a href="./shoppingCart.html">
+                    <i class="fa-solid fa-cart-shopping cursor-pointer"></i>
+                </a>
+            
+            </div>
+        </section>
+
+
+        <section class="flex items-center px-6">
+            <nav>
+                <ul class="flex gap-8 font-lora text-lg">
+                    <li><a href="./product.html" class="hover:underline">Produtos</a></li>
+                    <li><a href="#" class="hover:underline">SALE</a></li>
+                    <li><a href="#" class="hover:underline">Inspiration</a></li>
+                    <li><a href="#" class="hover:underline">Brands</a></li>
+                    <li><a href="#" class="hover:underline">Outlet</a></li>
+                </ul>
+            </nav>
+        </section>
+
+    </header>
+    <main class="p-3 bg-[#f5ebdd] ">
+
+        <section id="home" class="w-full h-[55vh] flex justify-center mt-[150px] font-poppins">
+
+            <section class="h-[300px] flex">
+
+
+                <div id="banner">
+                    <img src="./img/cafe_banner1.jpg" alt="" class="h-full object-cover">
+                </div>
+
+
+                <div id="description"
+                    class="text-center bg-[#302216] text-white h-full p-4 flex flex-col justify-center gap-4 w-[500px]">
+
+                    <h1 class="text-5xl font-bold">Café para todos os gosto</h1>
+
+
+                    <div class="flex justify-center gap-12">
+
+
+                        <button
+                            class="bg-[#efdbc7] text-[#121212] px-4 h-[50px] w-[150px] font-medium hover:bg-[#e7ccb6] transition">
+                            Shop Sales
+                        </button>
+
+
+                        <button
+                            class="border-[3px] border-white px-4 h-[50px] w-[150px] font-medium hover:bg-white hover:text-[#302216] transition">
+                            All products
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+        <section class="w-full h-[65vh] flex justify-center mt-[150px] gap-[20px] font-poppins">
+
+            <div class="relative h-[350px] w-[350px] bg-[url('./img/cafe_destaque.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="relative z-10 flex items-center justify-center h-full">
+                    <h1 class="text-white text-3xl font-bold">Best sellers</h1>
+                </div>
+
+            </div>
+            <div class="relative h-[350px] w-[350px] bg-[url('./img/cafe_destaque2.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="relative z-10 flex items-center justify-center h-full">
+                    <h1 class="text-white text-3xl font-bold">Seasonal</h1>
+                </div>
+
+            </div>
+            
+            <div class="relative h-[350px] w-[350px] bg-[url('./img/cafe_destaque3.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <a href="./category.html">
+                    <div class="relative z-10 flex items-center justify-center h-full">
+                        <h1 class="text-white text-3xl font-bold">Category</h1>
+                    </div>
+                </a>
+               
+
+            </div>
+            <div class="relative h-[350px] w-[350px] bg-[url('./img/cafe_destaque4.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="relative z-10 flex items-center justify-center h-full">
+                    <h1 class="text-white text-3xl font-bold">Outlet</h1>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="w-full h-[90vh]">
+            <h1 class="font-poppins text-2xl">New products</h1>
+
+            <section class="flex font-lora text-lg justify-center items-center gap-12">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+
+                    <!-- CARD 1 -->
+                    <div class="flex flex-col items-center gap-3 border border-black p-4 rounded-lg shadow-sm bg-white">
+                        <img src="./img/1-Cafe-Especial-Orfeu-Classico.jpg" alt="Cafe Especial Orfeu Classico"
+                            class="w-[180px] h-[260px] object-cover rounded-md">
+
+                        <h3 class="font-bold text-xl text-center w-[400px]">Orfeu Clássico</h3>
+                        <p class="text-lg font-semibold text-gray-700">R$ 16,99</p>
+
+                        <p class="font-medium text-center text-gray-800">Café torrado 100% Arábica.</p>
+
+                        <span class="bg-[#b69563] text-white px-4 py-1 rounded-md font-semibold">
+                            Torra média
+                        </span>
+
+                        <button
+                            class="w-full border-[2px] border-black py-2 font-semibold hover:bg-black hover:text-white transition">
+                            Order
+                        </button>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="flex flex-col items-center gap-3 border border-black p-4 rounded-lg shadow-sm bg-white">
+                        <img src="./img/baggio_cafe.jpg" alt="Baggio Café"
+                            class="w-[180px] h-[260px] object-cover rounded-md">
+
+                        <h3 class="font-bold text-xl text-center w-[400px]">Baggio Café</h3>
+                        <p class="text-lg font-semibold text-gray-700">R$ 16,99</p>
+
+                        <p class="font-medium text-center text-gray-800">Cacau com avelã.</p>
+
+                        <span class="bg-[#b69563] text-white px-4 py-1 rounded-md font-semibold">
+                            Torra média
+                        </span>
+
+                        <button
+                            class="w-full border-[2px] border-black py-2 font-semibold hover:bg-black hover:text-white transition">
+                            Order
+                        </button>
+                    </div>
+
+                   
+                          <div class="border border-black p-4 rounded-lg shadow-sm bg-white">
+                        <a href="product.html" class="flex flex-col items-center gap-3">
+                            <img src="./img/SUL_DE_MINAS.png" alt="Baggio Café Aroma de Chocolate"
+                                class="w-[180px] h-[260px] object-cover rounded-md">
+
+                            <h3 class="font-bold text-xl text-center mw-[400px]">Café Torrado e Moído Sul de Minas
+                                Gourmet 3
+                                Corações</h3>
+                            <p class="text-lg font-semibold text-gray-700">R$ 16,99</p>
+
+                            <p class="font-medium text-center text-gray-800">Café Torrado e Moído 100% Arábica.</p>
+
+                            <span class="bg-[#b69563] text-white px-4 py-1 rounded-md font-semibold">
+                                Torra média
+                            </span>
+
+                            <button
+                                class="w-full border-[2px] border-black py-2 font-semibold hover:bg-black hover:text-white transition">
+                                Order
+                            </button>
+                        </a>
+
+                    </div>
+                </div>
+
+            </section>
+        </section>
+
+        <section class="w-full h-[65vh] mt-[100px] flex justify-center">
+            <div class="relative h-[350px] w-[850px] bg-[url('./img/promo_box.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="relative z-10 flex items-center justify-center h-full flex-col">
+                    <h1 class="text-white text-3xl font-bold">Promo box</h1>
+                    <h1 class="text-white text-3xl font-bold">50%</h1>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="w-full h-[90vh]">
+            <h1 class="font-poppins text-2xl">Category highlights</h1>
+
+            <section class="flex font-lora text-lg justify-center items-center gap-12">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+
+                
+                    <div class="flex flex-col items-center gap-3 border border-black p-4 rounded-lg shadow-sm bg-white">
+                        <img src="./img/1-Cafe-Especial-Orfeu-Classico.jpg" alt="Cafe Especial Orfeu Classico"
+                            class="w-[180px] h-[260px] object-cover rounded-md">
+
+                        <h3 class="font-bold text-xl text-center w-[400px]">Orfeu Clássico</h3>
+                        <p class="text-lg font-semibold text-gray-700">R$ 16,99</p>
+
+                        <p class="font-medium text-center text-gray-800">Café torrado 100% Arábica.</p>
+
+                        <span class="bg-[#b69563] text-white px-4 py-1 rounded-md font-semibold">
+                            Torra média
+                        </span>
+
+                        <button
+                            class="w-full border-[2px] border-black py-2 font-semibold hover:bg-black hover:text-white transition">
+                            Order
+                        </button>
+                    </div>
+
+                  
+                    <div class="flex flex-col items-center gap-3 border border-black p-4 rounded-lg shadow-sm bg-white">
+                        <img src="./img/baggio_cafe.jpg" alt="Baggio Café"
+                            class="w-[180px] h-[260px] object-cover rounded-md">
+
+                        <h3 class="font-bold text-xl text-center w-[400px]">Baggio Café</h3>
+                        <p class="text-lg font-semibold text-gray-700">R$ 16,99</p>
+
+                        <p class="font-medium text-center text-gray-800">Cacau com avelã.</p>
+
+                        <span class="bg-[#b69563] text-white px-4 py-1 rounded-md font-semibold">
+                            Torra média
+                        </span>
+
+                        <button
+                            class="w-full border-[2px] border-black py-2 font-semibold hover:bg-black hover:text-white transition">
+                            Order
+                        </button>
+                    </div>
+
+                
+                    <div class="border border-black p-4 rounded-lg shadow-sm bg-white">
+                        <a href="product.html" class="flex flex-col items-center gap-3">
+                            <img src="./img/SUL_DE_MINAS.png" alt="Baggio Café Aroma de Chocolate"
+                                class="w-[180px] h-[260px] object-cover rounded-md">
+
+                            <h3 class="font-bold text-xl text-center mw-[400px]">Café Torrado e Moído Sul de Minas
+                                Gourmet 3
+                                Corações</h3>
+                            <p class="text-lg font-semibold text-gray-700">R$ 16,99</p>
+
+                            <p class="font-medium text-center text-gray-800">Café Torrado e Moído 100% Arábica.</p>
+
+                            <span class="bg-[#b69563] text-white px-4 py-1 rounded-md font-semibold">
+                                Torra média
+                            </span>
+
+                            <button
+                                class="w-full border-[2px] border-black py-2 font-semibold hover:bg-black hover:text-white transition">
+                                Order
+                            </button>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+        </section>
+
+
+        <section class="w-full h-[65vh] mt-[100px] flex justify-center gap-20 font-poppins">
+            <div class="relative h-[350px] w-[550px] bg-[url('./img/category.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="relative z-10 flex items-center justify-center h-full flex-col">
+                    <h1 class="text-white text-3xl font-bold">Category</h1>
+                    <h2 class="text-white text-2xl font-bold">25% products from Category</h2>
+                </div>
+
+            </div>
+            <div class="relative h-[350px] w-[550px] bg-[url('./img/outlet.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="relative z-10 flex items-center justify-center h-full flex-col">
+                    <h1 class="text-white text-3xl font-bold">Promo box</h1>
+                    <h1 class="text-white text-3xl font-bold">50%</h1>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="w-full h-[35vh] mt-[100px] font-poppins ">
+            <div class="flex gap-3 justify-around items-center bg-[#efdbc7] p-10">
+                <h3>Grab an extra 5% discount</h3>
+
+                <div class="flex items-center w-[500px] h-10 bg-white text-black px-2 rounded">
+                    <i class="fa-solid fa-magnifying-glass text-[#121212]"></i>
+
+                    <input type="text" class="w-full h-full outline-none border-none px-2 rounded font-poppins text-sm">
+
+                    <i class="fa-solid fa-x text-[#121212]"></i>
+                </div>
+
+                <button class="bg-[#fff] text-[#121212] px-4 h-[50px] w-[150px] font-medium ">
+                    Shop Sales
+                </button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#302216] text-[#f5e8d9] font-lora p-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-10">
+
+            <div class="space-y-4">
+                <h3 class="text-xl font-semibold">Need help?</h3>
+                <button class="bg-[#efdbc7] text-[#302216] px-6 py-2 rounded-full shadow">
+                    Contact Us
+                </button>
+            </div>
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Customer Support</h3>
+                <ul class="space-y-1">
+                    <li>Returns & Warranty</li>
+                    <li>Payments</li>
+                    <li>Shipping</li>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Corporate Info</h3>
+                <ul class="space-y-1">
+                    <li>About Us</li>
+                    <li>Brands</li>
+                    <li>Affiliates</li>
+                    <li>Investors</li>
+                    <li>Cookies</li>
+                </ul>
+            </div>
+
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Customer Support</h3>
+                <ul class="space-y-1">
+                    <li>Buy Gift Cards</li>
+                    <li>Redeem Card</li>
+                </ul>
+            </div>
+
+
+            <div class="space-y-4">
+                <h3 class="text-xl font-semibold">Location</h3>
+                <p>United States</p>
+
+
+                <div class="flex items-center gap-5 text-3xl mt-4">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>
